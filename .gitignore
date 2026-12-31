@@ -1,0 +1,4 @@
+bci-env/
+__pycache__/
+*.npy
+data/
